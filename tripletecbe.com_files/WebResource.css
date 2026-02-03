@@ -1,0 +1,36 @@
+﻿.RadDock_Default .rdMiddle .rdLeft,
+.RadDock_Default .rdMiddle .rdRight
+{
+	background-image: url('WebResource.axd?d=sjESO0aYHa-gt1K4TBHjed5S6UyWraeVQqPMlF_CYAi2ZqHasWz-kA0CNaAkU7qtVKgDLmekGlecLEe_u-zYDgR1eQpYpZ7UB1ergAJTHuegp5YguGm6ytf6HjwvqP60ZlAHYZipAlRPnaNiFD5cdCubqgWYUUfsRpEf-8K3ZW81&t=637927308760000000');
+}
+
+.RadDock_Default .rdTop .rdLeft,
+.RadDock_Default .rdTop .rdRight,
+.RadDock_Default .rdTop .rdCenter,
+.RadDock_Default .rdBottom .rdLeft,
+.RadDock_Default .rdBottom .rdRight,
+.RadDock_Default .rdBottom .rdCenter
+{
+	background-image: url('WebResource.axd?d=CczYN74rUM69Irqep5zuppdD92X-n1r3ht1Mt5Ntqj7_xrPCefK6MyYIUNQjgdrBXDlstNb2q7FnC01MqAppOSJbTzjbqyGfLeV0gcoWDEf3CcweK_8aX3iK5mwkE9yDgAbo1crmNCHeRHknZNQ2RInYRyBLt_j6bNH4HUXZnsY1&t=637927308760000000');
+}
+
+.RadDock_Default .rdCenter .rdCommands a span
+{
+	background-image: url('WebResource.axd?d=qf7MtoX7mhrRr7dMIrFIxD9VbvQAA_mQVu461TheeHKCUS73q35dUEzGQlbmedYTWo-HxGhYOaI9zX_HFO4R2_DrrC0jrExrgKvk7IMUs6it5W6YS-KYvex25fLRIl2oQnKvHPRRD2dGnZkzYLM6MXqDLEui0Hyd1QEyozgsYeU1&t=637927308760000000');
+}
+
+.RadDock_Default .rdMiddle .rdCenter,
+.RadDock_Default .rdBottom .rdCenter
+{
+	background-color: #fff;
+}
+
+.RadDock_Default .rdContent
+{
+	color: black;
+}
+
+.RadDock_Default em
+{
+	color: #000;
+}

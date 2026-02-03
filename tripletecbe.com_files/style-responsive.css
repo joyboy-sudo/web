@@ -1,0 +1,275 @@
+/*menu*/
+
+.navbar {
+    position: relative;
+    min-height: 0px !important;
+    margin-bottom: 0px !important;
+    border: 1px solid transparent;
+}
+
+.med-txt{
+	color: #396e00;
+}
+
+* {
+	font-family: "Open Sans", sans-serif;
+}
+
+.MenuControl_C_ctl00_HorizontalMenu_2 {
+    width: 1000px !important;
+}
+
+.container{    
+    font-family: "Open Sans", sans-serif;
+    font-size: 14px;text-align: left;
+    line-height: 20px;
+	}
+
+.navbar-nav>li>a {
+    padding-top:0 !important;
+    padding-bottom: 0 !important;
+}
+
+.container-fluid{padding-left:2px; padding-right:2px;}
+
+.navbar-nav {
+    display: table;
+    width: 100%;
+    text-align: center;
+    margin-left: 0  !important;
+    margin-right: 0 !important;   
+}
+
+.navbar{text-align:center;}
+.navbar-nav>li {
+    display: table-cell;
+    float: initial !important;
+	vertical-align: middle;
+}
+
+.navbar{ border:0 !important;     background-color: #2f2e2e !important;}
+
+.navbar .navbar-nav>li>a{color: #fff !important; font-size: 14px;}
+
+.navbar .navbar-nav>.open>a, .navbar .navbar-nav>.open>a:focus, .navbar .navbar-nav>.open>a:hover{    color: #000 !important;
+    background-color: #fff !important;}
+.container-fluid>.navbar-collapse, .container-fluid>.navbar-header, .container>.navbar-collapse, .container>.navbar-header{padding:0 2px;}	
+#MenuControl_C .dropdown-menu{padding:0 !important; animation:zoomIn 300ms;}
+
+.dropdown-menu>li>a:focus, .dropdown-menu>li>a:hover {
+    color: #fff !important;
+    text-decoration: none;
+   background-color: #2f2e2e !important;
+}
+
+.dropdown-menu>li>a:focus:after, .dropdown-menu>li>a:hover:after {
+        border-left-color: #fff !important;
+}
+	
+.navbar .navbar-nav>li>a:focus, .navbar .navbar-nav>li>a:hover {
+    color: #000 !important;
+    background-color: #fff !important;
+}
+
+.nav .open>a, .nav .open>a:focus, .nav .open>a:hover {
+    background-color: #2f2e2e !important;
+    border-color:#fff;
+    color: #fff !important;
+}
+
+#MenuControl_C .navbar,
+#MenuControl_C .container-fluid,
+#MenuControl_C .navbar-nav
+{height:100%;}
+
+#MenuControl_C #navbar-collapse-1{height:100% !important;}
+.nav>li>a{padding: 6px 2px;}
+
+button, input, select, textarea{color:#333 !important;}
+
+.table-responsive {
+    min-height: .01%;
+    overflow-y: hidden !important;
+}/* CSS Document */
+
+#FooterrControl1_tr_hitCounter{ color:#000 !important; }
+#FooterrControl2_tr_hitCounter{ color:#000 !important; }
+
+.container-fluid{padding-left:2px; padding-right:2px;}
+#form1 center #HomepagecontentControl_C table{margin-top:0 !important;}
+center #form1 #HomepagecontentControl_C table{margin-top:5px !important;}
+button, input, select, textarea{color:#111;}
+.dropdown-submenu>.dropdown-menu {
+    left: inherit !important;
+    right: 100% !important;
+}
+#MenuControl .container-fluid{
+    width:1140px !important;
+    height:50px;
+    /* position: absolute; */
+    background:#2f2e2e;
+    /* left: 8%; */
+    }
+@media(max-width:1140px){
+#MenuControl .container-fluid{
+    width:100% !important;
+    height:inherit;
+    position: relative;
+    background:#2f2e2e;
+    left: inherit;
+    justify-content: center;
+    }
+}
+@media(max-width:991px){
+#WhatsNewControl, #LoginControl{margin: 0 15px;}
+}
+@media(max-width:769px){
+.footer-lft p{text-align:center; margin-bottom:15px;}
+.footer-rht ul{text-align:center;}
+#widgetsControl, #widgetsControl_C{height:auto !important;}
+#MenuControl, #MenuControl_C{height:auto !important;}
+.nav>li>a{padding: 3px 4px !important;    font-size: 14px !important;}
+}
+@media(max-width:767px){
+.navbar-nav>li{display: block; text-align:left;}
+.nav>li>a { padding: 4px 40px !important; border-bottom:1px solid #eee;}
+.navbar-nav .open .dropdown-menu .dropdown-header, .navbar-nav .open .dropdown-menu>li>a{ padding: 4px 40px !important;}
+.navbar .navbar-toggle {
+    border:0; background-color: #fff;
+	    float: initial;
+    margin-left: auto;
+    margin-right: auto;
+}
+.navbar .navbar-toggle:focus, .navbar .navbar-toggle:hover {
+    background-color: #fff;
+    border: 0;
+}
+.navbar .navbar-toggle .icon-bar {
+    background-color: #333;
+}
+.navbar .navbar-nav .open .dropdown-menu>li>a{ color: #fff;}
+
+.dropdown-menu{padding: 5px 10px;}
+.navbar .navbar-nav .open .dropdown-menu>li>a:focus, .navbar .navbar-nav .open .dropdown-menu>li>a:hover{color:#eee;}
+.nav>li>a {
+    line-height: inherit;
+}
+	}
+	
+@media(max-width:736px){
+
+	}
+	
+@media(max-width:667px){
+	}
+	
+@media(max-width:568px){
+	
+	}
+	
+@media(max-width:480px){
+
+	}
+	
+@media(max-width:414px){
+
+	}
+	
+@media(max-width:375px){
+
+	}
+	
+@media(max-width:360px){
+
+}
+
+ .section-title h2 {
+        color: #1f2021;
+        font-size: 30px;
+        position: relative;
+        margin-bottom: 25px;
+        padding-bottom: 27px;
+        text-transform: uppercase;
+        text-align: center;
+    }
+    .section-title h2:before {
+        border-bottom: 1px solid #1f2021;
+        bottom: 0;
+        content: "";
+        left: 50%;
+        margin-left: -50px;
+        position: absolute;
+        width: 100px;
+    }
+    .section-title h2:after {
+        background: none repeat scroll 0 0 #fff;
+        border: 1px solid #1F2021;
+        border-radius: 25px;
+        bottom: -6px;
+        content: "";
+        height: 11px;
+        left: 50%;
+        margin-left: -5.5px;
+        position: absolute;
+        width: 11px;
+    }
+    .section-title p {
+    line-height: 25px;
+    font-weight: 300;
+    font-size: 15px;
+    margin: 0 auto 85px;
+    width: 420px;
+    }
+    .About_Flex{
+        display: flex;
+        margin-bottom: 30px;
+    }
+    .About_para_heading{
+        font-size: 26px;
+    font-weight: 500;
+color: #6bbe2e;
+    }
+    .About_Img{
+        margin-right: 20px;
+    }
+    .About_Flex img{
+        width: 120px;
+        height: auto;
+    }
+    .project_Img{
+        
+        margin-bottom: 30px;
+    }
+    .project_Img img{
+        margin: 0 auto;
+    }
+   
+.project_Img_subheading h3{
+	font-size:20px;
+	color:#6bbe2e
+}
+.table tr, .table td,.table th{border:1px solid black}
+.table-striped>tbody>tr:nth-of-type(odd) {
+    background-color: #2ca02c;
+}
+.table-striped>tbody>tr:nth-of-type(even) {
+    background-color: #6bbe2f;
+}
+.table>tbody>tr>th{
+    border-top: 1px solid #000;
+}
+#FooterrControl1_lbl_hitsCounter{
+    position: relative;
+    z-index: 10;
+}
+#FooterrControl1_lbl_hitMessage{
+	position: relative;
+    z-index: 10;
+}
+@media screen and (max-width:960px){
+    #WidgetControl1_C{overflow:scroll !important;}
+    .section-title p{
+		width: auto
+		
+    }
+}
